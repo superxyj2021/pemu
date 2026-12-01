@@ -18,7 +18,8 @@ My inspiration and motivation come from these coffees~~~
 
 
   
-About This Emulator\  
+About This Emulator\
+  
 This emulator is forked from Cpasjuste's pemu project on GitHub. Its current and future goal is to serve as a FBNeo frontend for Switch. There are no plans to add other cores to become an all-in-one RetroArch-style emulator.
 The aim is to build the best FBNeo frontend with a polished UI and intuitive, user-friendly controls.  
 
