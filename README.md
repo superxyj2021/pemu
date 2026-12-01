@@ -1,4 +1,9 @@
 
+<p align="center">
+  <a href="https://github.com/superxyj2021/pemu/blob/master/README.md">English</a> |
+  <a href="https://github.com/superxyj2021/pemu/blob/master/README_CN.md">中文</a>
+</p>
+
 ## Portable FBNeo Plus
 
 若您喜欢这款模拟器，不妨请作者喝杯咖啡 ☕✨
