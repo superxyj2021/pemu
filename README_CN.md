@@ -1,4 +1,9 @@
 
+<p align="center">
+  <a href="https://github.com/superxyj2021/pemu/blob/master/README.md"><img src="https://img.shields.io/badge/Lang-English-blue"></a>
+  <a href="https://github.com/superxyj2021/pemu/blob/master/README_CN.md"><img src="https://img.shields.io/badge/Lang-中文-red"></a>
+</p>
+
 ## Portable FBNeo Plus
 
 若您喜欢这款模拟器，不妨请作者喝杯咖啡 ☕✨\
